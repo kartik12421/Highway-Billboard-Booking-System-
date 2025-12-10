@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Add New Board</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Admin Panel - Add New Advertisement Board</h1>
+        <nav>
+            <a href="index.html">View Boards</a>
+            <a href="dashboard.html">Your Dashboard</a>
+            <button id="logout-button">Logout</button>
+        </nav>
+    </header>
+    <main>
+        <form id="add-board-form">
+            <label for="location">Location:</label>
+            <input type="text" id="location" name="location" required>
+
+            <label for="size">Size:</label>
+            <input type="text" id="size" name="size" required>
+
+            <label for="price">Price:</label>
+            <input type="number" id="price" name="price" step="0.01" required>
+
+            <button type="submit">Add Board</button>
+        </form>
+        <div id="message"></div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

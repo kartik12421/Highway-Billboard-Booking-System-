@@ -1,0 +1,411 @@
+/* General Body and Typography */
+body {
+    font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eef2f7; /* Light blue-gray background */
+    color: #333;
+    line-height: 1.6;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+/* Header Styling */
+header {
+    background-color: #2c3e50; /* Darker blue-gray */
+    color: #ffffff;
+    padding: 1.5em 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+nav {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a,
+nav button {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.8em 1.5em;
+    border: 1px solid #4a698c; /* Slightly lighter border */
+    border-radius: 25px; /* More rounded */
+    background-color: #34495e; /* Slightly lighter background */
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav button:hover {
+    background-color: #4a698c;
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Main Content Area */
+main {
+    padding: 30px;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Boards List Grid */
+#boards-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Individual Board Card */
+.board-card {
+    border: none; /* Remove default border */
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Softer, more prominent shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.board-card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.board-card h3 {
+    margin-top: 0;
+    color: #3498db; /* Brighter blue for titles */
+    font-size: 1.6em;
+    border-bottom: 2px solid #ecf0f1; /* Subtle separator */
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.board-card p {
+    margin: 8px 0;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.board-card .status {
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.board-card .status.available {
+    color: #27ae60; /* Green */
+    background-color: #e6f7ee;
+}
+
+.board-card .status.booked {
+    color: #e74c3c; /* Red */
+    background-color: #fdeded;
+}
+
+.board-card button {
+    background-color: #28a745; /* Green for action */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px; /* Rounded button */
+    cursor: pointer;
+    font-size: 1.05em;
+    margin-top: 15px;
+    width: 100%; /* Full width button */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.board-card button:hover {
+    background-color: #218838;
+    transform: translateY(-1px);
+}
+
+.board-card button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fdfdfd;
+}
+
+form label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="password"] {
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 1em;
+    width: 100%;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form input[type="password"]:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    outline: none;
+}
+
+form button[type="submit"] {
+    background-color: #3498db; /* Blue for primary actions */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.1em;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+form button[type="submit"]:hover {
+    background-color: #2980b9;
+    transform: translateY(-1px);
+}
+
+/* Message Div */
+#message {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+#message.error-message {
+    background-color: #fdeded;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+}
+
+#message.success-message {
+    background-color: #e6f7ee;
+    color: #27ae60;
+    border: 1px solid #27ae60;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a,
+    nav button {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    main {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    #boards-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Chat Page Specific Styles */
+.chat-main {
+    display: flex;
+    gap: 20px;
+    min-height: 600px; /* Adjust as needed */
+}
+
+.chat-sidebar {
+    flex: 1; /* Takes 1 part of available space */
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.chat-sidebar h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#conversation-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.conversation-item {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.conversation-item:hover {
+    background-color: #e9ecef;
+}
+
+.conversation-item.active {
+    background-color: #d4edda; /* Highlight active conversation */
+    font-weight: bold;
+}
+
+.conversation-item h4 {
+    margin: 0 0 5px 0;
+    color: #3498db;
+}
+
+.conversation-item p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chat-window {
+    flex: 3; /* Takes 3 parts of available space */
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-window h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.messages-display {
+    flex-grow: 1;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.message-item {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 70%;
+}
+
+.message-item.sent {
+    background-color: #dcf8c6; /* Light green for sent messages */
+    align-self: flex-end;
+}
+
+.message-item.received {
+    background-color: #e0e0e0; /* Light gray for received messages */
+    align-self: flex-start;
+}
+
+.message-item strong {
+    display: block;
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.message-item span {
+    font-size: 0.8em;
+    color: #888;
+    display: block;
+    margin-top: 5px;
+}
+
+.message-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.message-form textarea {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 20px; /* More rounded */
+    font-size: 1em;
+    resize: none; /* Disable vertical resize */
+    min-height: 40px;
+    max-height: 100px; /* Limit height */
+    overflow-y: auto;
+}
+
+.message-form button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.message-form button:hover {
+    background-color: #2980b9;
+}
+
+@media (max-width: 768px) {
+    .chat-main {
+        flex-direction: column;
+    }
+
+    .chat-sidebar {
+        min-height: 200px;
+    }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Chats - Highway Ad Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Your Chats</h1>
+        <nav>
+            <a href="index.html">View All Boards</a>
+            <a href="dashboard.html">Your Dashboard</a>
+            <a href="admin.html">Admin Panel</a>
+            <button id="logout-button">Logout</button>
+        </nav>
+    </header>
+    <main class="chat-main">
+        <div class="chat-sidebar">
+            <h2>Conversations</h2>
+            <ul id="conversation-list">
+                <!-- Conversations will be loaded here -->
+                <p>No conversations yet.</p>
+            </ul>
+        </div>
+        <div class="chat-window">
+            <h2 id="chat-partner-name">Select a conversation</h2>
+            <div id="messages-display" class="messages-display">
+                <!-- Messages will be loaded here -->
+            </div>
+            <form id="message-form" class="message-form">
+                <input type="hidden" id="message-board-id">
+                <input type="hidden" id="message-receiver-id">
+                <textarea id="message-text" placeholder="Type your message..." required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

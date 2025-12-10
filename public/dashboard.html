@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Highway Ad Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Your Dashboard</h1>
+        <nav>
+            <a href="index.html">View All Boards</a>
+            <a href="chat.html">Chats</a>
+            <a href="admin.html">Admin Panel</a>
+            <button id="logout-button">Logout</button>
+        </nav>
+    </header>
+    <main>
+        <h2>Your Booked Advertisement Boards</h2>
+        <div id="user-boards-list">
+            <!-- User's booked boards will be loaded here by JavaScript -->
+            <p>No boards booked yet.</p>
+        </div>
+
+        <div id="message-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <h2>Conversation for Board <span id="modal-board-id"></span></h2>
+                <div id="messages-display"></div>
+                <form id="message-form">
+                    <input type="hidden" id="message-board-id">
+                    <input type="hidden" id="message-receiver-id">
+                    <textarea id="message-text" placeholder="Type your message..." required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
